@@ -1,0 +1,6 @@
+supplier_id,supplier_name,region,country,nearshore_category,as9100_cert,itar_compliant,npi_support_score,unit_cost_usd,lead_time_weeks,lead_time_variability_weeks,defect_rate_pct,on_time_delivery_pct,annual_capacity_units,tooling_cost_usd,moq_units,geo_risk_score_1to5,financial_stability_score_1to5,raw_material_exposure_pct,currency_exposure_pct,notes
+S1,AeroComposites West,North America,USA,Domestic,Yes,Yes,5,18650,10,2,0.8,97,900,750000,50,1,5,42,5,Closest engineering support; premium cost; strong delivery reliability.
+S2,SkyLaminate Monterrey,North America,Mexico,Nearshore,Yes,No,4,16200,14,3,1.5,92,1200,500000,100,2,4,55,35,Balanced option; good capacity; slightly higher lead-time variability.
+S3,EuroFiber Structures,Europe,Germany,Offshore,Yes,No,4,17150,16,2,1.1,94,800,620000,75,2,5,48,20,Strong quality; stable lead times; moderate capacity constraints.
+S4,Pacific Advanced Composites,Asia,Japan,Offshore,Yes,No,5,19200,12,2,0.6,96,650,900000,40,1,5,45,15,Top quality and engineering partnership; high tooling and unit cost; lower capacity.
+S5,SE Asia Composite Works,Asia,Vietnam,Offshore,No,No,2,14850,20,5,2.8,85,2000,400000,200,4,3,72,50,Lowest cost; higher risk/variability; certification gap requires qualification plan.

@@ -1,0 +1,6 @@
+rfq_id,component_family,component_name,annual_volume_units,supplier_id,quoted_unit_price_usd,tooling_cost_usd,moq_units,incoterms,payment_terms,lead_time_weeks,quote_valid_until,comments
+RFQ-CFP-001,Airframe Structures,Carbon Fiber Structural Panel,1200,S1,18650,750000,50,FCA,Net 30,10,2026-03-31,"Premium cost, strong OTD; domestic support."
+RFQ-CFP-001,Airframe Structures,Carbon Fiber Structural Panel,1200,S2,16200,500000,100,FCA,Net 45,14,2026-03-31,Nearshore; solid capacity; moderate variability.
+RFQ-CFP-001,Airframe Structures,Carbon Fiber Structural Panel,1200,S3,17150,620000,75,DAP,Net 30,16,2026-03-31,High quality; capacity limited.
+RFQ-CFP-001,Airframe Structures,Carbon Fiber Structural Panel,1200,S4,19200,900000,40,FCA,Net 30,12,2026-03-31,Top quality; high tooling; capacity tight.
+RFQ-CFP-001,Airframe Structures,Carbon Fiber Structural Panel,1200,S5,14850,400000,200,FOB,Net 60,20,2026-03-31,Lowest cost; needs qualification (modeled).
