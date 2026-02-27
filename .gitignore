@@ -6,3 +6,6 @@ env/
 .env/
 .DS_Store
 .streamlit/
+suppliers.csv
+rfq_quotes.csv
+material_index.csv
